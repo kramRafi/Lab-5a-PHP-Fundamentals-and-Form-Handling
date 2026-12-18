@@ -1,4 +1,3 @@
-
 <?php
 $students = [
     ['name'=>'Alice', 'program'=>'BIP', 'age'=>21],
