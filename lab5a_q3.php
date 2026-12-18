@@ -1,4 +1,3 @@
-
 <h2>Student Information Form</h2>
 
 <form method="post">
